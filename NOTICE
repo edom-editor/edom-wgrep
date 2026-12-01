@@ -1,0 +1,7 @@
+edom-wgrep is under the BSD Zero Clause License (LICENSE).
+
+It is an independent implementation of the documented interface of wgrep: its
+manual and behaviour observed from the outside. It contains no code of wgrep; the
+names of its commands, variables, keys and menus are kept so that what users and Lisp
+code know carries over. edom-wgrep is not affiliated with or endorsed by the authors of
+wgrep.
